@@ -1,0 +1,8 @@
+numpy==1.26.4
+cython==3.0.12
+lightfm==1.17
+pandas
+scipy
+matplotlib
+seaborn
+statsmodels
